@@ -1,0 +1,10 @@
+# Changes to agent setup, checks and dependency files need the owner's review.
+/.github/ @jaxon-wq
+/.claude/ @jaxon-wq
+/scripts/check.sh @jaxon-wq
+/CLAUDE.md @jaxon-wq
+/AGENTS.md @jaxon-wq
+/REVIEW.md @jaxon-wq
+/package.json @jaxon-wq
+/package-lock.json @jaxon-wq
+/tsconfig.json @jaxon-wq
